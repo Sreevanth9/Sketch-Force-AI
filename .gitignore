@@ -1,0 +1,21 @@
+# Ignore build and compilation outputs
+**/build/
+**/dist/
+**/target/
+**/*.class
+**/*.log
+
+# Ignore local NetBeans private state
+**/nbproject/private/
+
+# Ignore huge libraries (like the 162MB aws-java-sdk jar which exceeds GitHub's 100MB file limit)
+**/*.jar
+
+# Ignore local JavaFX SDK and resource zips
+**/javafx-sdk-21.0.1/
+**/faces.zip
+**/elements/credentials
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
